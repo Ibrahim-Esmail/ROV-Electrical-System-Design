@@ -19,27 +19,31 @@
 </table>
 
 
+
+
 ## Table of Contents
  
-1. [Summary](#-summary)
-2. [Project at a Glance](#-project-at-a-glance)
-3. [My Role & Impact](#-my-role--impact)
-4. [Board Details & Real Life Photos for PCB](#-board-details)
-5. [Notes](#-notes)
-
+1. [Summary](#summary)
+2. [Project at a Glance](#project-at-a-glance)
+3. [My Role & Impact](#my-role--impact)
+4. [Board Details & Real Life Photos for PCB](#board-details)
+5. [Notes](#notes)
 
 
 ## Summary
- 
+
+
 I led the hardware subteam responsible for the electrical system of an underwater ROV. I defined the system-level architecture, planned R&D across the **power**, **control** and **actuator** subsystems, trained team members in PCB design, reviewed and approved their **4-layer** boards, and prepared the manufacturing packages (merged BOMs, Gerbers, manufacturer-capability checks).
+
+
 
 ## Project at a Glance
 | Item | Details |
 |------|---------|
 | **Project** | ROV electrical system (power, control, actuators) |
 | **Organization** | [Aquaphoton Academy (student-run robotics team)] |
-| **Designing Period** | [1 month from 17 Sep 2026 - 20 Oct 2026] |
-| **Team size** | [8] hardware members |
+| **Designing Period** | [17 Sep 2026 - 20 Oct 2026 (1 month)] |
+| **Team size** | 8 hardware members |
 | **Boards delivered** | 8 PCBs, all 4-layer |
 | **Tools** | Altium Designer, Altium 365 Workspace |
 | **Fabrication** | NextPCB  |
@@ -59,6 +63,8 @@ I led the hardware subteam responsible for the electrical system of an underwate
 | **Fabrication readiness** | Merged each board's BOM  into a master BOM, generated Gerber files and verified every design against the selected manufacturer's capabilities |
 | **Inventory management** | Organized the electronic component inventory by procuring storage boxes and developing an Excel-based tracking sheet for component classification and inventory management |
 |**Testing and Debugging**| Directed hardware testing, debugging and fault fixing for the ROV electrical systems|
+
+
 
 
  ##  Board Details & Real Life Photos for PCB
@@ -168,9 +174,8 @@ I led the hardware subteam responsible for the electrical system of an underwate
 
 </details>
  
----
 
-# Notes
+## Notes
 
 - Some PCBs may appear **partially assembled** . The system was engineered for long-term modularity and expansion, providing CAN, SPI, I²C, and UART interfaces, extensive motor-driver capacity, and spare I/O **to accommodate future requirements with minimal hardware redesign**.
 
