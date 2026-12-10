@@ -41,8 +41,8 @@ I led the hardware subteam responsible for the electrical system of an underwate
 | Item | Details |
 |------|---------|
 | **Project** | ROV electrical system (power, control, actuators) |
-| **Organization** | [Aquaphoton Academy (student-run robotics team)] |
-| **Designing Period** | [17 Sep 2026 - 20 Oct 2026 (1 month)] |
+| **Organization** | Aquaphoton Academy (student-run robotics team) |
+| **Designing Period** | 17 Sep 2026 - 20 Oct 2026 (1 month) |
 | **Team size** | 8 hardware members |
 | **Boards delivered** | 8 PCBs, all 4-layer |
 | **Tools** | Altium Designer, Altium 365 Workspace |
