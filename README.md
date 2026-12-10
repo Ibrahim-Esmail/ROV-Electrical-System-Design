@@ -26,7 +26,7 @@
 1. [Summary](#summary)
 2. [Project at a Glance](#project-at-a-glance)
 3. [My Role & Impact](#my-role--impact)
-4. [Board Details & Real Life Photos for PCB](#board-details)
+4. [Board Details & Real Life Photos for PCB](#board-details--real-life-photos-for-pcb)
 5. [Notes](#notes)
 
 
