@@ -166,6 +166,9 @@ I led the hardware subteam responsible for the electrical system of an underwate
 </p>
 <p align="center"><b>Figure 9: Buck Converter </b></p>
 
+</details>
+ 
+---
 
 # Notes
 
