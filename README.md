@@ -173,11 +173,28 @@ I led the hardware subteam responsible for the electrical system of an underwate
 <p align="center"><b>Figure 9: Buck Converter </b></p>
 
 </details>
+
+
+</details>
+
+<details>
+<summary><b>8 ·  Raspberry Pi CM4 Carrier Board</b></summary>
  
+- Developed a custom Raspberry Pi Compute Module 4 (CM4) carrier board to replace the commercial Raspberry Pi 4, reducing cost and enabling system-specific integration.
+- Integrated USB Type-C power input, USB Type-A peripheral connectivity, CSI camera interface, and Ethernet connectivity, with load-switch and ESD protection. 
+- **Status:** ongoing R&D. The project continues next season to finalize testing, reliability, enclosure design and system integration.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/15e88745-7860-45f2-9202-337026078103"width="40%"/>
+</p>
+<p align="center"><b>Figure 10: CM4 Carrier Board </b></p>
+
+</details>
+
 
 ## Notes
 
-- Some PCBs may appear **partially assembled** . The system was engineered for long-term modularity and expansion, providing CAN, SPI, I²C, and UART interfaces, extensive motor-driver capacity, and spare I/O **to accommodate future requirements with minimal hardware redesign**.
+- Some PCBs may appear **partially assembled** . The system was engineered for long-term modularity and expansion, providing CAN, SPI, I2C, and UART interfaces, extensive motor-driver capacity, and spare I/O **to accommodate future requirements with minimal hardware redesign**.
 
 - The schematics and PCB layouts are **not included** here because the detailed board designs were created by team members. My contribution was to **lead the hardware design**.
   
