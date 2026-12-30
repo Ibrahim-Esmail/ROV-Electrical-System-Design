@@ -161,7 +161,7 @@ I led the hardware subteam responsible for the electrical system of an underwate
 </details>
 
 <details>
-<summary><b>7 · Custom Adjustable Buck Converter</b></summary>
+<summary><b>7 · Custom Adjustable 20A Buck Converter</b></summary>
  
 - **Custom-designed adjustable buck converter** (80 V input range, 20 A), developed to replace heavier and more costly off-the-shelf modules.
 - **Compact, configurable design** that maximizes internal electrical enclosure space and supports wider voltage ranges.
